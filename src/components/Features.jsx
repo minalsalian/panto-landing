@@ -6,7 +6,7 @@ export default function Features(){
       <div className="container features-grid">
         <div className="feature-visual">
           <div className="visual-card" aria-hidden></div>
-          <img className="feature-image" src="/img/whyus.png" alt="living room showcase" />
+          <img className="feature-image" src="img/whyus.png" alt="living room showcase" />
         </div>
 
         <div className="feature-content">

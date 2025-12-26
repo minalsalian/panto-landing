@@ -3,13 +3,13 @@ import "./Reviews.css";
 function Reviews() {
   const reviews = [
     {
-      bg: "/img/r1.png",
+      bg: "img/r1.png",
        },
     {
-      bg: "/img/r2.png"
+      bg: "img/r2.png"
       },
     {
-      bg: "/img/r3.png"
+      bg: "img/r3.png"
      
     },
   ];

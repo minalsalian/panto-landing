@@ -45,7 +45,7 @@ export default function Products() {
           <button className="nav left" aria-label="Previous" onClick={() => scroll(-1)}>◀</button>
 
           <div className="products-grid">
-          <img src="/img/product-card-1.png" alt="Product card" />
+          <img src="img/product-card-1.png" alt="Product card" />
          
         </div>
 
