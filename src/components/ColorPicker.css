@@ -1,0 +1,80 @@
+.color-picker {
+  position: absolute;
+  left: 18%;
+  bottom: 24%;
+  z-index: 4;
+}
+
+/* Top bubble */
+.picker-bubble {
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 14px;
+  padding: 8px 10px;
+  display: flex;
+  gap: 8px;
+  position: relative;
+}
+
+/* Pointer triangle */
+.picker-bubble::after {
+  content: "";
+  position: absolute;
+  left: 28px;
+  bottom: -6px;
+  width: 12px;
+  height: 12px;
+  background: rgba(0, 0, 0, 0.55);
+  transform: rotate(45deg);
+}
+
+/* Color dots */
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.orange { background: #e68412; }
+.teal   { background: #06c0c3; }
+.grey   { background: #d8d8d8; }
+
+/* active */
+.active {
+  border-width: 3px;
+}
+
+/* Bottom draggable circle */
+.drag-circle {
+  margin-top: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.25);
+  display: grid;
+  place-items: center;
+}
+
+/* White center */
+.inner-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .color-picker {
+    left: 10%;
+    bottom: 18%;
+  }
+}
+
+@media (max-width: 600px) {
+  .color-picker {
+    left: 6%;
+    bottom: 14%;
+  }
+}

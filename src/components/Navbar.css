@@ -1,0 +1,142 @@
+/* NAVBAR BASE */
+.navbar {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 16px 0;
+  z-index: 10;
+}
+
+/* MAIN FLEX CONTAINER */
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 90%;
+  display: flex;
+  align-items: center;         /* ⭐ PERFECT VERTICAL ALIGN */
+  justify-content: space-between;
+  position: relative;
+  color: #fff;
+}
+
+/* LOGO */
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+/* CENTER NAV — FIXED LIKE FIGMA */
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  list-style: none;
+  gap: 36px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #e58411;
+}
+
+/* RIGHT SECTION */
+.right-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* CART */
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  font-size: 22px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -10px;
+  right: -12px;
+  background: #E58411;
+  color: white;
+  padding: 4px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* BURGER */
+.burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,.2);
+  background: transparent;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.burger-lines {
+  width: 20px;
+  height: 2px;
+  background: white;
+  box-shadow: 0 -6px 0 white, 0 6px 0 white;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 80px;
+  right: 0;
+  background: rgba(0,0,0,.65);
+  padding: 12px;
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.mobile-menu a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.mobile-menu a:hover {
+  background: rgba(255,255,255,.08);
+  border-radius: 6px;
+}
+
+/* SHOW BURGER & MOBILE MENU BELOW 900px */
+@media (max-width: 900px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .mobile-menu.open {
+    display: block;
+  }
+}

@@ -1,0 +1,100 @@
+.whyus {
+  padding: 88px 0;
+  background: #ffffff;
+  color: #111;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+/* main layout */
+.whyus-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;   /* left heading — right cards */
+  gap: 48px;
+  align-items: start;
+}
+
+/* heading block */
+.whyus-heading h2 {
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  margin: 0;
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.whyus .lead {
+  color: #6b6b6b;
+  margin-top: 16px;
+  max-width: 380px;
+  line-height: 1.6;
+}
+
+/* right side cards */
+.whyus-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.whyus-item {
+  padding: 6px 0;
+  transition: transform .2s ease;
+}
+
+.whyus-item:hover {
+  transform: translateY(-3px);
+}
+
+.whyus-item h4 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.whyus-item p {
+  margin: 0 0 10px;
+  color: #6b6b6b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* link */
+.more-info {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+/* ===================== */
+/* 📱 Tablet — stack heading on top */
+@media (max-width: 1024px) {
+  .whyus-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .whyus .lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .whyus-items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===================== */
+/* 📱 Mobile — 1 card per row */
+@media (max-width: 600px) {
+  .whyus {
+    padding: 40px 0;
+  }
+
+  .whyus-items {
+    grid-template-columns: 1fr;
+  }
+
+  .whyus-heading h2 {
+    font-size: 1.6rem;
+  }
+}

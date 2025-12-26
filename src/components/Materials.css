@@ -1,0 +1,90 @@
+.materials {
+  padding: 120px 0;
+  background: #ffffff;
+}
+
+.materials-container {
+  max-width: 1200px;
+  margin: auto;
+  width: 90%;
+
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT TEXT */
+.tag {
+  color: #e58411;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.materials-text h2 {
+  font-size: 36px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.materials-text .desc {
+  color: #777;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.more {
+  color: #e58411;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* RIGHT IMAGES GRID — 3 images */
+.materials-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.materials-images img {
+  width: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* 1 big image on top */
+.big {
+  grid-column: span 2;
+  height: 260px;
+}
+
+/* 2 small images below */
+.small {
+  height: 180px;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .materials-container {
+    grid-template-columns: 1fr;
+  }
+
+  .materials-text h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .materials-images {
+    grid-template-columns: 1fr;
+  }
+
+  .big,
+  .small {
+    grid-column: span 1;
+    height: auto;
+  }
+}

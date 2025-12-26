@@ -1,0 +1,39 @@
+.products { padding: 72px 0; background: #f6f6f6; }
+.container { max-width: var(--max-width); margin: 0 auto; width: 90%; }
+.products-title { text-align: center; font-size: 1.6rem; margin-bottom: 18px; font-weight: 800; }
+
+.filters { display: flex; justify-content: center; margin-bottom: 22px; }
+.pills { background: rgba(0,0,0,0.03); padding: 6px; border-radius: 999px; display: inline-flex; gap: 8px; }
+.pill { background: transparent; border: none; padding: 8px 12px; border-radius: 999px; cursor: pointer; color: #444; }
+.pill.active { background: #fff; box-shadow: 0 4px 18px rgba(9,10,15,0.04); color: #1a1a1a; }
+
+.carousel-wrap { position: relative; display: flex; align-items: center; }
+.products-grid { display: flex; gap: 18px; overflow-x: auto; padding: 12px 8px; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }
+.product-card { min-width: 220px; width: 220px; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 18px rgba(9,10,15,0.06); display: flex; flex-direction: column; }
+.product-image { background: transparent; display: flex; align-items: center; justify-content: center; padding: 18px; }
+.products-grid img { width: 1200px; height: 400px; object-fit: contain; }
+.product-body { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.category { font-size: 0.8rem; color: #9aa0a6; }
+.product-title { margin: 0; font-size: 1rem; color: #0b1b2b; }
+.stars { color: var(--color-accent); font-size: 0.9rem; letter-spacing: 0.6px; }
+.product-meta { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.price { font-weight: 800; color: #0b1b2b; }
+.add { background: #071834; color: #fff; width: 38px; height: 38px; border-radius: 999px; border: none; cursor: pointer; font-size: 18px; }
+
+.nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 999px; border: none; background: #fff; box-shadow: 0 6px 18px rgba(9,10,15,0.08); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.nav.left { left: -20px; }
+.nav.right { right: -20px; }
+
+.view-all { text-align: center; margin-top: 18px; }
+.view-all a { color: var(--color-accent); font-weight: 600; text-decoration: none; }
+
+/* responsive */
+@media (max-width: 900px) {
+  .product-card { width: 260px; min-width: 260px; }
+  .nav { display: none; }
+}
+@media (max-width: 480px) {
+  .products-title { font-size: 1.25rem; }
+  .product-card { width: 86%; min-width: 86%; margin: 0 auto; }
+  .pills { gap: 6px; padding: 6px; }
+}
